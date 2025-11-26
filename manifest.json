@@ -1,0 +1,16 @@
+{
+  "name": "单词乐园",
+  "short_name": "单词乐园",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fefce8",
+  "theme_color": "#fefce8",
+  "description": "少儿英语互动学习游戏",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
